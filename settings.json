@@ -31,9 +31,9 @@
       "repeat": true,
       "repeat-delay": 120,
       "messages": [
-        "This server is Hacked",
-        "i will destroy your entire World",
-        "Fuck you!!!!"
+        "",
+        "",
+        ""
       ]
     },
     "chat-log": true,
